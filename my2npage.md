@@ -2,5 +2,5 @@
 
 ---
 
-- [] checklist1
-- [] checklist2
+- [ ] checklist1
+- [ ] checklist2
